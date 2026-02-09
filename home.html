@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Royal hair saloon</title>
+   <style>
+        body {
+            margin: 0;
+            padding: 0;
+            background-image: url("logo images/back_ground_images.jpg");
+            background-size: cover;
+            background-position: center;
+            background-repeat: no-repeat;
+            min-height: 100vh;
+        }
+
+        /* Glass header */
+        header {
+            padding: 0;
+        }
+        .glass {
+            background: rgba(255,255,255,0.06);
+            color: #fff;
+            padding: 12px 20px;
+            -webkit-backdrop-filter: blur(8px);
+            backdrop-filter: blur(8px);
+            border: 1px solid rgba(255,255,255,0.12);
+            box-shadow: 0 4px 30px rgba(0,0,0,0.15);
+            border-radius: 10px;
+            margin: 12px auto;
+            max-width: 1200px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 12px;
+            flex-wrap: wrap;
+        }
+        .header-inner {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            width: 100%;
+        }
+        .logo {
+            width: 56px;
+            height: 56px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 1px solid rgba(255,255,255,0.12);
+            box-shadow: 0 4px 18px rgba(0,0,0,0.12);
+            background: rgba(255,255,255,0.02);
+            flex: 0 0 auto;
+        }
+
+        nav ul {
+            list-style: none;
+            padding: 0;
+            margin: 10px 0 0 0;
+        }
+        nav ul li {
+            display: inline-block;
+            margin: 0 8px;
+        }
+
+        /* Glass-style nav links */
+        .nav-link {
+            display: inline-block;
+            padding: 8px 14px;
+            color: #fff;
+            text-decoration: none;
+            font-weight: 600;
+            background: rgba(255,255,255,0.03);
+            border-radius: 999px;
+            -webkit-backdrop-filter: blur(6px);
+            backdrop-filter: blur(6px);
+            border: 1px solid rgba(255,255,255,0.08);
+            transition: transform 0.12s ease, background 0.12s ease, box-shadow 0.12s ease;
+        }
+        .nav-link:hover,
+        .nav-link:focus {
+            background: rgba(255,255,255,0.08);
+            transform: translateY(-2px);
+            box-shadow: 0 6px 18px rgba(0,0,0,0.12);
+            text-decoration: none;
+        }
+        input[type="text"] {
+            padding: 8px 10px;
+            margin-top: 8px;
+            background: rgba(255,255,255,0.08);
+            color: #fff;
+            border: 1px solid rgba(255,255,255,0.12);
+            border-radius: 6px;
+            outline: none;
+        }
+        input[type="text"]::placeholder {
+            color: rgba(255,255,255,0.8);
+        }
+    </style>
+
+
+</head>
+<body>
+
+    <header class="glass">   
+        <img class="logo" src="logo images/hair_studio_logo.png" alt="Royal Hair Saloon logo">
+       <h1>Royal Hair Saloon</h1>   
+       
+     
+    <input type="text" placeholder="Search...">
+    
+     <nav>
+            <ul>
+                <li><a class="nav-link" href="home.html">Home</a></li>
+                <li><a class="nav-link" href="Services.html">Services</a></li>
+                <li><a class="nav-link" href="About.html">About</a></li>
+                <li><a class="nav-link" href="Contact.html">Contact</a></li>
+            </ul>
+        </nav>
+
+         </header> 
+</body>
+</html>

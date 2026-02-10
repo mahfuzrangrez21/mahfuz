@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gallery - Royal Hair Saloon</title>
+    <style>
+        body { font-family: Arial, sans-serif; margin: 0; padding: 20px; background:#fafafa; }
+        h1 { text-align:center; }
+
+        .gallery { 
+            display: grid; 
+            grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); 
+            gap: 12px; max-width:1100px; 
+            margin: 20px auto;
+         }
+        .gallery a {
+             display:block;
+              overflow:hidden;
+               border-radius:8px;
+                box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+             }
+        .gallery img { 
+            width:100%; 
+            height:160px; 
+            object-fit:cover;
+             display:block;
+              transition: transform .25s ease;
+             }
+
+        .gallery a:hover img { 
+            transform: scale(1.05); 
+        }
+
+        .caption {
+             text-align:center;
+              font-size:0.9rem;
+               color:#333; 
+               margin-top:8px;
+             }
+        @media (max-width:480px){
+             .gallery img{ height:120px } 
+            }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Our Work — Gallery</h1>
+        <p style="text-align:center; color:#666;">Click any image to view full size. Replace placeholders with your images in the <code>images/</code> folder.</p>
+    </header>
+
+    <main>
+        <section class="gallery" id="gallery">
+            <!-- Replace the `src` values with your own images (e.g., images/gallery1.jpg) -->
+            <a href="https://via.placeholder.com/1200x800?text=Image+1" target="_blank" rel="noopener noreferrer">
+                <img src="https://via.placeholder.com/600x400?text=Image+1" alt="Gallery Image 1">
+            </a>
+            <a href="https://via.placeholder.com/1200x800?text=Image+2" target="_blank" rel="noopener noreferrer">
+                <img src="https://via.placeholder.com/600x400?text=Image+2" alt="Gallery Image 2">
+            </a>
+            <a href="https://via.placeholder.com/1200x800?text=Image+3" target="_blank" rel="noopener noreferrer">
+                <img src="https://via.placeholder.com/600x400?text=Image+3" alt="Gallery Image 3">
+            </a>
+            <a href="https://via.placeholder.com/1200x800?text=Image+4" target="_blank" rel="noopener noreferrer">
+                <img src="https://via.placeholder.com/600x400?text=Image+4" alt="Gallery Image 4">
+            </a>
+            <a href="https://via.placeholder.com/1200x800?text=Image+5" target="_blank" rel="noopener noreferrer">
+                <img src="https://via.placeholder.com/600x400?text=Image+5" alt="Gallery Image 5">
+            </a>
+            <a href="https://via.placeholder.com/1200x800?text=Image+6" target="_blank" rel="noopener noreferrer">
+                <img src="https://via.placeholder.com/600x400?text=Image+6" alt="Gallery Image 6">
+            </a>
+        </section>
+
+        <p class="caption" style="max-width:1100px; margin: 12px auto; color:#666;">Tip: Put your image files in <code>images/</code> and update the <code>src</code> and <code>href</code> to point to those files. If you want, I can add the images for you—just upload them here or tell me their filenames.</p>
+    </main>
+</body>
+</html>
